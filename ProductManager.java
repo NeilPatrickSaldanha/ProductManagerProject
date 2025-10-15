@@ -27,4 +27,13 @@ public class ProductManager {
         System.out.println("Product: " + productName);
         System.out.println("Price: $" + price);
     }
+
+    public double calculateDiscount(double discountPercentage) {
+        if (discountPercentage < 0 || discountPercentage > 100) {
+            System.out.println("Invalid discount percentage");
+            return price;
+        }
+        double discountAmount = price * (discountPercentage / 100);
+        return price - discountAmount;
+    }
 }
